@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Oumaima</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Parisienne&family=Poppins:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff8fd3, #b86ef7, #f7d4f3);
+      overflow: hidden;
+      color: #fff;
+      text-align: center;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    h2 {
+      font-family: 'Parisienne', cursive;
+      font-size: 2rem;
+    }
+
+    .quiz-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      transition: opacity 1s ease;
+      z-index: 2;
+      position: relative;
+    }
+
+    .question {
+      background-color: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+      width: 85%;
+      max-width: 400px;
+      margin: 20px auto;
+      color: #fff;
+      text-align: center;
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    button {
+      background-color: #fff;
+      color: #b80074;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 16px;
+      margin: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    button:hover {
+      background-color: #b80074;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    .cake-section {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cake-image {
+      width: 350px;
+      height: 350px;
+      border-radius: 20px;
+      background: radial-gradient(circle, #ff8bb3, #ffb7d1, #ffcce0);
+      position: relative;
+      box-shadow: 0 4px 40px rgba(0,0,0,0.3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      animation: appear 1.5s ease;
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .cake-decoration {
+      position: absolute;
+      width: 80%;
+      height: 50%;
+      bottom: 10%;
+      background: linear-gradient(to top, #7b3f00 30%, #ffb3c6 80%);
+      border-radius: 50% 50% 20% 20% / 50% 50% 10% 10%;
+      box-shadow: inset 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .cake-strawberry {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background-color: #ff4c4c;
+      border-radius: 50%;
+      top: 20%;
+      left: 20%;
+      box-shadow: 100px 0 #ff4c4c, 50px -20px #ff4c4c;
+      border: 2px solid #fff;
+    }
+
+    .cake-candle {
+      position: absolute;
+      top: 10%;
+      width: 10px;
+      height: 60px;
+      background: repeating-linear-gradient(to bottom, #fff 0%, #ff69b4 20%, #fff 40%);
+      border-radius: 5px;
+    }
+
+    .flame {
+      position: absolute;
+      top: -15px;
+      left: -5px;
+      width: 20px;
+      height: 20px;
+      background: radial-gradient(circle, #ffcc00, #ff6600);
+      border-radius: 50%;
+      animation: flicker 0.2s infinite alternate;
+    }
+
+    @keyframes flicker {
+      from { transform: scale(1); opacity: 1; }
+      to { transform: scale(1.2); opacity: 0.8; }
+    }
+
+    .cake-number {
+      position: absolute;
+      top: 35%;
+      font-family: 'Parisienne', cursive;
+      font-size: 3rem;
+      color: #b80074;
+    }
+
+    .message {
+      background-color: rgba(255,255,255,0.25);
+      color: #fff;
+      padding: 25px;
+      border-radius: 20px;
+      margin-top: 30px;
+      max-width: 600px;
+      font-size: 22px;
+      font-family: 'Parisienne', cursive;
+      line-height: 1.7;
+    }
+
+    .floating-heart {
+      position: absolute;
+      color: #ff69b4;
+      animation: float 6s linear infinite;
+      font-size: 30px;
+      opacity: 0.8;
+      z-index: 1;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-100vh) scale(1.8);
+        opacity: 0;
+      }
+    }
+
+    .flowers-bg {
+      background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20210205/pngtree-pink-purple-flower-romantic-background-image_552757.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: 0.25;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="flowers-bg"></div>
+
+  <div class="quiz-container" id="quiz">
+    <div class="question" id="q1">
+      <h2>Where are we now?</h2>
+      <button onclick="checkAnswer(1, '2', '1')">1 - Kitchen</button>
+      <button onclick="checkAnswer(1, '2', '2')">2 - Your room</button>
+      <button onclick="checkAnswer(1, '2', '3')">3 - W.C</button>
+    </div>
+
+    <div class="question" id="q2" style="display:none;">
+      <h2>Who is the best player ever?</h2>
+      <button onclick="checkAnswer(2, '3', '1')">1 - Ronaldo</button>
+      <button onclick="checkAnswer(2, '3', '2')">2 - Messi</button>
+      <button onclick="checkAnswer(2, '3', '3')">3 - Slimani</button>
+    </div>
+
+    <div class="question" id="q3" style="display:none;">
+      <h2>Who was born today?</h2>
+      <button onclick="checkAnswer(3, 'any', '1')">1 - The beautiful princess</button>
+      <button onclick="checkAnswer(3, 'any', '2')">2 - The pretty girl</button>
+      <button onclick="checkAnswer(3, 'any', '3')">3 - My best sister</button>
+    </div>
+  </div>
+
+  <div class="cake-section" id="cake">
+    <div class="cake-image">
+      <div class="cake-decoration"></div>
+      <div class="cake-strawberry"></div>
+      <div class="cake-candle"><div class="flame"></div></div>
+      <div class="cake-number">22</div>
+    </div>
+    <div class="message">
+      Happy birthday my beautiful sister 💗 I love you so much not just cuz you’re my soulmate but also cuz you’re the only one who understands me, the only one who I trust and the only one who makes my day hundred times better. I’m so thankful that you’re my sister 💗💗
+    </div>
+  </div>
+
+  <audio id="bgMusic" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4bba1f4bb0.mp3?filename=romantic-piano-110998.mp3"></audio>
+
+  <script>
+    const messages = [
+      "Correct!! Wow you’re such a genius queen 💖",
+      "Correct!! I can’t believe how clever you are 💕",
+      "Correct!! And you are all of them 😉"
+    ];
+
+    function checkAnswer(qNum, correct, chosen) {
+      if (correct === 'any' || correct === chosen) {
+        alert(messages[qNum-1]);
+        setTimeout(() => {
+          document.getElementById(`q${qNum}`).style.display = 'none';
+          if (document.getElementById(`q${qNum+1}`)) {
+            document.getElementById(`q${qNum+1}`).style.display = 'block';
+          } else {
+            document.getElementById('quiz').style.display = 'none';
+            document.getElementById('cake').style.display = 'flex';
+            document.getElementById('bgMusic').play();
+          }
+        }, 2000);
+      } else {
+        alert('Oops, try again princess 💗');
+      }
+    }
+
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('floating-heart');
+      heart.textContent = ['💖','💞','💗','💕'][Math.floor(Math.random()*4)];
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 5 + Math.random()*3 + 's';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 8000);
+    }
+
+    setInterval(createHeart, 300);
+  </script>
+</body>
+</html>
